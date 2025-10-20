@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Қазақ ағартушылары туралы</title>
+    <style>
+        body {
+            background: url("fon.jpg") no-repeat center center fixed;
+            background-size: cover;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #222;
+            line-height: 1.6;
+            margin: 40px;
+        }
+
+        h1 {
+            color: red;
+            font-size: 48px;
+            text-align: center;
+            animation: slideIn 2s ease-out;
+            margin-bottom: 40px;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(-100px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        dl {
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 20px 40px;
+            border-radius: 12px;
+            max-width: 900px;
+            margin: 0 auto;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+
+        dt {
+            margin-top: 40px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        dt img {
+            float: left;
+            margin-right: 20px;
+            border-radius: 10px;
+            width: 200px;
+            height: 280px;
+            object-fit: cover;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+
+        dd {
+            font-size: 18px;
+            margin-left: 220px;
+            margin-bottom: 10px;
+        }
+
+        ol {
+            margin-left: 240px;
+            font-size: 18px;
+        }
+
+        em {
+            color: #007acc;
+            font-style: normal;
+            font-weight: bold;
+        }
+
+        /* 🔽 WhatsApp батырмасы стилі */
+        .whatsapp-button {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        .whatsapp-button:hover {
+            background-color: #1DA851;
+            transform: scale(1.05);
+        }
+
+        .contact-container {
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Біздің мақтанышымыз!</h1>
+
+    <dl>
+        <dt>
+            <img src="https://th.bing.com/th/id/OIP.wfaYc3jB6efEewsXJk-NwwHaG4?w=222&h=207&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3" alt="Абай Құнанбайұлы">
+            Абай (Ибраһим) Құнанбайұлы (1845–1904)
+        </dt>
+        <dd>
+            Ақын, ағартушы, қазақ әдебиетінің классигі, қазақ әдеби тілінің негізін қалаушы,
+            философ, композитор, аудармашы, саяси қайраткер. Абай шығармалары қазақ халқының
+            әлеуметтік, қоғамдық, моральдық мәселелерін арқау еткен.
+        </dd>
+        <dd><em>Абай Құнанбайұлы шығармалары</em></dd>
+        <ol>
+            <li>«Қара сөздері»</li>
+            <li>«Көзімнің қарасы»</li>
+            <li>«Жиырма өлеңі»</li>
+        </ol>
+
+        <dt>
+            <img src="https://th.bing.com/th/id/OIP.hx92yNYwEVX3lNW5Cbd68QHaHa?w=156&h=180&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3" alt="Мұхтар Әуезов">
+            Мұхтар Омарханұлы Әуезов (1897–1961)
+        </dt>
+        <dd>
+            Қазақтың ұлы жазушысы, қоғам қайраткері, ғалым, Қазақ КСР Ғылым академиясының академигі,
+            филология ғылымдарының докторы, профессор. Әлемге әйгілі «Абай жолы» роман-эпопеясы арқылы
+            қазақ халқының тарихын, мәдениетін әлемге танытқан.
+        </dd>
+        <dd><em>Мұхтар Әуезовтің шығармалары</em></dd>
+        <ol>
+            <li>«Абай жолы»</li>
+            <li>«Өскен өркен»</li>
+            <li>«Қараш-қараш оқиғасы»</li>
+        </ol>
+    </dl>
+
+    <!-- 🔽 WhatsApp батырмасы -->
+    <div class="contact-container">
+        <a href="https://wa.me/77477461838" class="whatsapp-button" target="_blank">
+            📞 Бізбен WhatsApp арқылы хабарласыңыз
+        </a>
+    </div>
+
+</body>
+</html>
